@@ -3,7 +3,7 @@
 These scripts are compact examples of the software commands described in
 method.
 
-## Layout
+## catalogue
 
 | Directory | Method section | Key software |
 | --- | --- | --- |
